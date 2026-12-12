@@ -1,0 +1,80 @@
+{
+  "version": "1.2.0",
+  "author": "James & Anne",
+  "title": "Eisenkot Wins a 5 Hour Shoutfest",
+  "podcastName": "it's giving news",
+  "chapters": [
+    {
+      "startTime": 0.0,
+      "title": "Cold Open"
+    },
+    {
+      "startTime": 28.09,
+      "title": "Today, in Like, History\u2026"
+    },
+    {
+      "startTime": 168.11,
+      "title": "First Read"
+    },
+    {
+      "startTime": 440.32,
+      "title": "The Reid Between Lines: Eisenkot"
+    },
+    {
+      "startTime": 616.78,
+      "title": "Markets & Trades"
+    },
+    {
+      "startTime": 721.96,
+      "title": "Local Pulse"
+    },
+    {
+      "startTime": 876.85,
+      "title": "Freshly Hatched: Trending on Bluesky"
+    },
+    {
+      "startTime": 933.95,
+      "title": "Nobody Asked"
+    },
+    {
+      "startTime": 1015.22,
+      "title": "I Like Planes"
+    },
+    {
+      "startTime": 1139.85,
+      "title": "Watt's Good"
+    },
+    {
+      "startTime": 1176.24,
+      "title": "Hot Enough to Matter"
+    },
+    {
+      "startTime": 1280.58,
+      "title": "Culture Maxxing"
+    },
+    {
+      "startTime": 1394.54,
+      "title": "Now Showing"
+    },
+    {
+      "startTime": 1551.01,
+      "title": "Fantasy Football"
+    },
+    {
+      "startTime": 1580.67,
+      "title": "Hot Take: Math"
+    },
+    {
+      "startTime": 1626.36,
+      "title": "The Wild Files"
+    },
+    {
+      "startTime": 1670.6,
+      "title": "And That's the Read"
+    },
+    {
+      "startTime": 1686.86,
+      "title": "Relax Maxxing"
+    }
+  ]
+}
