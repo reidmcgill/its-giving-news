@@ -1,0 +1,80 @@
+{
+  "version": "1.2.0",
+  "author": "James & Anne",
+  "title": "Kourtney Sells Gummies for $1bn",
+  "podcastName": "it's giving news",
+  "chapters": [
+    {
+      "startTime": 0.0,
+      "title": "Cold Open"
+    },
+    {
+      "startTime": 18.56,
+      "title": "Today, in Like, History\u2026"
+    },
+    {
+      "startTime": 45.37,
+      "title": "First Read"
+    },
+    {
+      "startTime": 211.3,
+      "title": "The Reid Between Lines: Oracle"
+    },
+    {
+      "startTime": 409.56,
+      "title": "Markets & Trades"
+    },
+    {
+      "startTime": 476.76,
+      "title": "Local Pulse"
+    },
+    {
+      "startTime": 602.21,
+      "title": "Freshly Hatched"
+    },
+    {
+      "startTime": 719.03,
+      "title": "Nobody Asked"
+    },
+    {
+      "startTime": 766.06,
+      "title": "I Like Planes"
+    },
+    {
+      "startTime": 825.24,
+      "title": "Watt's Good"
+    },
+    {
+      "startTime": 873.98,
+      "title": "Hot Enough to Matter"
+    },
+    {
+      "startTime": 904.3,
+      "title": "Culture Maxxing"
+    },
+    {
+      "startTime": 945.07,
+      "title": "Now Showing: Nielsen\u2019s The Gauge"
+    },
+    {
+      "startTime": 1020.39,
+      "title": "Go Sports and Stuff: Deion Sanders"
+    },
+    {
+      "startTime": 1093.82,
+      "title": "Hot Take: Math"
+    },
+    {
+      "startTime": 1131.34,
+      "title": "The Wild Files"
+    },
+    {
+      "startTime": 1167.17,
+      "title": "And That's the Read"
+    },
+    {
+      "startTime": 1186.01,
+      "title": "Relax Maxxing"
+    }
+  ]
+}
