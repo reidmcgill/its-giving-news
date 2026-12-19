@@ -1,0 +1,72 @@
+{
+  "version": "1.2.0",
+  "author": "James & Anne",
+  "title": "Netflix Buys the World Cup",
+  "podcastName": "it's giving news",
+  "chapters": [
+    {
+      "startTime": 0.0,
+      "title": "Cold Open"
+    },
+    {
+      "startTime": 21.08,
+      "title": "First Read"
+    },
+    {
+      "startTime": 246.01,
+      "title": "The Reid Between Lines"
+    },
+    {
+      "startTime": 393.45,
+      "title": "Markets & Trades"
+    },
+    {
+      "startTime": 539.33,
+      "title": "Local Pulse"
+    },
+    {
+      "startTime": 577.25,
+      "title": "Freshly Hatched"
+    },
+    {
+      "startTime": 662.59,
+      "title": "Nobody Asked"
+    },
+    {
+      "startTime": 709.08,
+      "title": "I Like Planes"
+    },
+    {
+      "startTime": 777.38,
+      "title": "Watt's Good"
+    },
+    {
+      "startTime": 799.96,
+      "title": "Hot Enough to Matter"
+    },
+    {
+      "startTime": 818.21,
+      "title": "Culture Maxxing"
+    },
+    {
+      "startTime": 926.97,
+      "title": "Now Showing"
+    },
+    {
+      "startTime": 949.48,
+      "title": "Hot Take: Math"
+    },
+    {
+      "startTime": 979.16,
+      "title": "The Wild Files"
+    },
+    {
+      "startTime": 1016.24,
+      "title": "And That's the Read"
+    },
+    {
+      "startTime": 1029.25,
+      "title": "Relax Maxxing"
+    }
+  ]
+}
