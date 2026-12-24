@@ -1,0 +1,80 @@
+{
+  "version": "1.2.0",
+  "author": "James & Anne",
+  "title": "US Gas Prices Hit Y2K Levels",
+  "podcastName": "it's giving news",
+  "chapters": [
+    {
+      "startTime": 0.0,
+      "title": "Cold Open"
+    },
+    {
+      "startTime": 21.97,
+      "title": "First Read"
+    },
+    {
+      "startTime": 97.39,
+      "title": "The Reid Between Lines: Nvidia"
+    },
+    {
+      "startTime": 287.1,
+      "title": "Markets & Trades"
+    },
+    {
+      "startTime": 336.97,
+      "title": "Local Pulse"
+    },
+    {
+      "startTime": 454.67,
+      "title": "Freshly Hatched"
+    },
+    {
+      "startTime": 551.48,
+      "title": "Nobody Asked: WorldRUA"
+    },
+    {
+      "startTime": 601.99,
+      "title": "I Like Planes"
+    },
+    {
+      "startTime": 671.01,
+      "title": "Watt's Good: PJM President"
+    },
+    {
+      "startTime": 698.3,
+      "title": "Hot Enough to Matter"
+    },
+    {
+      "startTime": 758.08,
+      "title": "Culture Maxxing"
+    },
+    {
+      "startTime": 792.94,
+      "title": "Now Showing: Movie Review"
+    },
+    {
+      "startTime": 867.42,
+      "title": "Go Sports and Stuff"
+    },
+    {
+      "startTime": 942.0,
+      "title": "Fantasy Football"
+    },
+    {
+      "startTime": 964.76,
+      "title": "Hot Take: Math"
+    },
+    {
+      "startTime": 999.95,
+      "title": "The Wild Files"
+    },
+    {
+      "startTime": 1034.0,
+      "title": "And That's the Read"
+    },
+    {
+      "startTime": 1051.64,
+      "title": "Relax Maxxing"
+    }
+  ]
+}
