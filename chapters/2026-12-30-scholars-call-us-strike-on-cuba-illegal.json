@@ -1,0 +1,76 @@
+{
+  "version": "1.2.0",
+  "author": "James & Anne",
+  "title": "Scholars Call US Strike on Cuba Illegal",
+  "podcastName": "it's giving news",
+  "chapters": [
+    {
+      "startTime": 0.0,
+      "title": "Cold Open"
+    },
+    {
+      "startTime": 44.46,
+      "title": "First Read: Warriors' reported Davis trade"
+    },
+    {
+      "startTime": 692.53,
+      "title": "The Reid Between Lines: Gemini code copied"
+    },
+    {
+      "startTime": 1018.93,
+      "title": "Markets & Trades: Oracle's reported chip loan"
+    },
+    {
+      "startTime": 1188.66,
+      "title": "Local Pulse: Gates's $10.2 billion nonprofit"
+    },
+    {
+      "startTime": 1379.66,
+      "title": "Freshly Hatched: Five AI CEOs face Congress"
+    },
+    {
+      "startTime": 1558.72,
+      "title": "I Like Planes: SpaceX files Lunarlink network"
+    },
+    {
+      "startTime": 1863.1,
+      "title": "Watt's Good: Tanker hit at Saudi refinery"
+    },
+    {
+      "startTime": 1999.09,
+      "title": "Hot Enough to Matter: Xuwei nuclear buildout"
+    },
+    {
+      "startTime": 2079.5,
+      "title": "Culture Maxxing: Meta AI chief's apology"
+    },
+    {
+      "startTime": 2418.84,
+      "title": "Now Showing: Doomsday tops Monday box office"
+    },
+    {
+      "startTime": 2583.23,
+      "title": "Go Sports and Stuff: Cardinals fire their GM"
+    },
+    {
+      "startTime": 2710.35,
+      "title": "Fantasy Football: Winston takes over at QB"
+    },
+    {
+      "startTime": 2747.04,
+      "title": "Hot Take: Math \u2014 Alzheimer's blood test"
+    },
+    {
+      "startTime": 2810.59,
+      "title": "The Wild Files: Houseboat at Boston Logan"
+    },
+    {
+      "startTime": 2909.01,
+      "title": "And That's the Read"
+    },
+    {
+      "startTime": 2925.07,
+      "title": "Relax Maxxing"
+    }
+  ]
+}
